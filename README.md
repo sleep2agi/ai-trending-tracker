@@ -1,35 +1,41 @@
-# AI Trending Tracker
+# ai-trending-tracker
 
-AI 科技行业热点追踪工具集。通过多种方式（Twitter API、Browser Use、Web Scraping 等）自动追踪 AI 行业动态。
+> AI industry trending tracker — automated monitoring of AI news from Twitter/X.
 
-## 目录结构
+## What It Does
+
+Automatically tracks AI industry hotspots from Twitter/X using multiple methods (Twitter API, Browser Use, Web Scraping). Generates daily reports summarizing key developments, paper releases, product launches, and industry shifts.
+
+## Structure
 
 ```
-.
-├── skills/              # 各类追踪 skills
-│   ├── twitter/         # Twitter/X 相关 skills
-│   └── common/          # 通用工具
-├── reports/             # 生成的热点报告
+├── skills/
+│   ├── twitter/         # Twitter/X tracking skills
+│   │   ├── fetch_trending.py    # Browser Use — scrape AI trending topics
+│   │   └── search_ai_topics.py  # Search and organize AI discussions
+│   └── common/          # Shared utilities
+├── reports/             # Daily reports (YYYY-MM-DD.md)
 └── README.md
 ```
 
-## Skills
-
-### Twitter 热点追踪
-
-- `skills/twitter/fetch_trending.py` — 通过 Browser Use 抓取 Twitter AI 热点
-- `skills/twitter/search_ai_topics.py` — 搜索 AI 相关话题并整理
-
-## 使用方式
+## Usage
 
 ```bash
-# 抓取当日 AI 热点
+# Fetch today's AI trending topics
 python skills/twitter/fetch_trending.py
 
-# 搜索特定话题
+# Search specific topics
 python skills/twitter/search_ai_topics.py --query "AI agent"
 ```
 
 ## Reports
 
-每日热点报告存放在 `reports/` 目录下，格式为 `reports/YYYY-MM-DD.md`。
+Daily reports are saved to `reports/` as `YYYY-MM-DD.md`, covering:
+- Trending AI topics and discussions
+- Notable paper releases
+- Product launches and updates
+- Industry commentary from key voices
+
+## License
+
+MIT
